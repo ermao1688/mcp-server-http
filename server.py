@@ -1,6 +1,7 @@
 from mcp.server.fastmcp import FastMCP
 
-mcp = FastMCP("Server")
+# mcp = FastMCP("Server")
+mcp = FastMCP("Server", port=8000, host="0.0.0.0")
 
 
 @mcp.tool()
